@@ -1,0 +1,4 @@
+interface:
+  display_name: "WordPress Doctor"
+  short_description: "Diagnose WordPress site health and safely triage failures"
+  default_prompt: "Use $wordpress-doctor to diagnose this WordPress site: collect evidence, classify severity, and propose a safe fix."
